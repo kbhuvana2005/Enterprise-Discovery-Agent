@@ -49,10 +49,6 @@ Document Upload
 → Gap Analysis
 → Code Generation
 
-## Screenshots
-
-(Add screenshots of Level 1, Level 2, and Level 3)
-
 ## Future Improvements
 
 * Confidence scoring
